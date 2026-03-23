@@ -17,7 +17,6 @@
     </None>
   </ItemGroup>
 
-  <!-- Stops ad-hoc scratch files (e.g. from editor "run selection") from breaking the build -->
   <ItemGroup>
     <Compile Remove="tempCodeRunnerFile.cs" />
   </ItemGroup>
